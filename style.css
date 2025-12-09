@@ -1,0 +1,101 @@
+.bdlinks {
+  position: relative;
+}
+
+.bdlinks::after {
+  content: "➤";
+  color: #669ffd;
+  position: absolute;
+  left: calc(100% + 20px);
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.date &.active {
+  width: 100%;
+}
+
+.form-button :hover {
+  background-color: darkblue;
+}
+
+.modal-form {
+  display: none;
+}
+
+.modal-content {
+  display: none;
+}
+
+.active {
+  display: block;
+}
+
+.slick-list {
+  overflow: hidden;
+}
+
+.header {
+  box-shadow: black;
+}
+
+/* yo chai read more wala ko lagi use checkbox label */
+#ch {
+  display: none;
+}
+
+#ch:checked ~ .hidden-text {
+  display: block;
+}
+
+#ch:checked ~ .read-more {
+  display: none;
+}
+
+.hidden-text {
+  display: none;
+}
+
+label {
+  cursor: pointer;
+  display: inline-block;
+}
+/* yeta sama read more */
+
+li {
+  position: relative;
+}
+
+.highlightlist-tick-blue li::before {
+  content: "";
+  position: absolute;
+  left: -3%;
+  width: 1em;
+  height: 1em;
+  /* Replace with your own blue SVG tick data URL */
+
+  background: url(images/check.png) no-repeat center center;
+  background-size: 100% 100%;
+}
+.includelist li::before {
+  content: "";
+  position: absolute;
+  left: -2%;
+  width: 1em;
+  height: 1em;
+  /* Replace with your own blue SVG tick data URL */
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: url(images/check.png) no-repeat center center;
+  background-size: 100% 100%;
+}
+.excludelist li::before {
+  content: "❌";
+  position: absolute;
+  left: -2%;
+  width: 1em;
+  height: 1em;
+  /* Replace with your own blue SVG tick data URL */
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
